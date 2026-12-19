@@ -1,0 +1,26 @@
+                    var                 let                 const
+scope               functional          block               block
+                    global
+
+reassigned          yes                 yes                 no 
+redeclared          yes                 no                  no 
+access before       undefined           reference           reference error  
+declare                                 error               
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*- LOOPS AND CONDITIONALS *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+1.if(condition){}
+2.if(condition){}
+  elseif(condition){}
+  else{}
+3. switch(value){
+    case1: 
+        break
+    case2: 
+        break
+    default: 
+        break
+}
+
+
+4. for of 
+5. for in 
