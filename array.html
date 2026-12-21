@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARRAY</title>
+</head>
+<body>
+    <script>
+        // push
+        // let fruits=["banana","apple"];
+        // fruits.push("orange")
+        // console.log(fruits)
+
+        // pop
+        // let remove=fruits.pop();
+        // console.log(fruits)
+        // console.log("removed element is:"+remove)
+
+        // map
+        // let no=[1,2,3,4,5,6,7,8,9,10]
+        // let newarr=no.map(function(n){
+        //     return n**2
+        // })
+        // console.log(newarr)
+
+        // filter
+        // let filterarr=newarr.filter(function(a){
+        //     if (a%2==0)
+        //         return a
+        // })
+        // console.log(filterarr)
+
+        // forEach
+        // no.forEach(function(n){ console.log(n)})
+
+        // includes
+        // console.log(newarr.includes(100))
+        // console.log(filterarr.includes(9))
+
+        // find
+        let crew=[{rank:1,name:"luffy"},{rank:2,name:"zoro"},{rank:3,name:"sanji"}]
+        let pirate=crew.find(function(l){
+            if (l.rank==2)
+            return l;
+        })
+        console.log(pirate)
+
+        let no=[1,2,3,4,5,6,7,8,9,10]
+        let odd=no.find(function(n){
+            if (n%2!=0)
+                return n 
+        })
+        console.log(odd)
+    </script>
+</body>
+</html>

@@ -8,7 +8,9 @@ access before       undefined           reference           reference error
 declare                                 error               
 
 *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*- LOOPS AND CONDITIONALS *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
 1.if(condition){}
+
 2.if(condition){}
   elseif(condition){}
   else{}
@@ -21,6 +23,11 @@ declare                                 error
         break
 }
 
-
 4. for of 
 5. for in 
+
+* toFixed(n)--- gives n digits after decimal after round off 
+* isNaN-- not a number , use to compare string and number returns true if not number , and false if number 
+* parseInt-- converts any datatype to int without round off
+* parseFloat-- converts any datatype to float 
+* .entries()-- returns value in pair of value and index like 0:"Raj"
