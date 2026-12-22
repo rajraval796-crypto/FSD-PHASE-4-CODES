@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="message">Click the button to change my style.</div>
+    
+    <script>
+        const styleDiv = (backgroundColor, color, fontSize = "24px", fontStyle = "italic") => {
+            const message = document.getElementById("message");
+            message.style.backgroundColor = backgroundColor;
+            message.style.color = color;
+            message.style.fontSize = fontSize;
+            message.style.fontStyle = fontStyle;
+        };
+    </script>
+    <button onclick="styleDiv('lightblue', 'red')">Change style</button>
+</body>
+</html>

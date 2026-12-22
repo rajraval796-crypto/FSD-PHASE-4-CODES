@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST AND SPREAD PARAMETERS</title>
+</head>
+<body>
+    <script>
+        // REST 
+
+        // function fun(a,...b){
+        //     console.log(a)
+        //     console.log(b)
+        // }
+        // fun(1,2,3,4,5)
+
+        // SPREAD
+
+        // function fun(a,b,c){
+        //     return a+b+c;
+
+        // }
+        // const num=[10,20,30]
+        // console.log(fun(...num))
+
+        // const word="ABCDEFHIJK"
+        // console.log([...word])
+
+        // MERGING ARRAY USING SPREAD
+
+        const numbers=[1,2,3]
+        const second=[11,12,13]
+        console.log([...numbers,...second])
+        console.log([...numbers,...second,22,23])
+    </script>
+</body>
+</html>
