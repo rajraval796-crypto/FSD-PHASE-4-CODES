@@ -86,10 +86,6 @@ style
 
 *-addEventListener()
 
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* *JS VALIDATION -*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
 
-write a js to handle the folowing mouse events 
-1. if mouse is over heading should turn yellow 
-2. if mouse goes out then it should turn black
-3.if findtime button is clicked then shiw date and time information
-4.if button name red is clicked then bg color should turn red , 
-and button name green is clickde then bgcolor should be green
+
