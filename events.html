@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVENTS</title>
+</head>
+<body>
+    <h1 onmouseover="fun()">hiii</h1>
+    <h2>hiii</h2>
+    <script>
+        
+        function fun(){
+            document.querySelector("h1").style.color="red"
+        }
+
+        function red(){
+            document.querySelector("h2").style.color="green"
+        }
+        document.querySelector("h2").addEventListener("mouseover",red)
+    </script>
+</body>
+</html>

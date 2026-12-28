@@ -62,6 +62,34 @@ getAttribute()
 removeAttribute()
 style
 
-write ES6 function to be called on button click , take one div with some text 
-and no decoration initially take font size and style as default argument and pass 
-bg-color and color while passing arguments to functions style should change on button click 
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* EVENTS *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+
+*-mouse: onclick
+         onmousedown
+         onmouseover
+         onup
+         onmouseout
+
+*-keyboard: onkeypress
+            onkeydown
+            onkeyup
+
+*-form: onsubmit
+        onblur
+        onfocus
+        onchange
+        oninput
+
+*-event.key
+*-event.button
+
+*-addEventListener()
+
+
+write a js to handle the folowing mouse events 
+1. if mouse is over heading should turn yellow 
+2. if mouse goes out then it should turn black
+3.if findtime button is clicked then shiw date and time information
+4.if button name red is clicked then bg color should turn red , 
+and button name green is clickde then bgcolor should be green

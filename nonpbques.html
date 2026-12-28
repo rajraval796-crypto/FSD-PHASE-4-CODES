@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NON PB CODES</title>
+</head>
+<body>
+    <h1 onmouseover="this.style.color='yellow'"
+        onmouseout="this.style.color='black'">hehehehe</h1>
+    <button id="b1" onclick="f1()">FIND TIME</button>
+    <p id="p1"></p>
+    <button onclick="red()">RED</button>
+    <button onclick="green()">GREEN</button>
+    <script>
+        function f1(){
+            document.getElementById("p1").innerHTML=new Date();
+        }
+
+        function red(){
+            document.querySelector("body").style.backgroundColor="red"
+        }
+        function green(){
+            document.querySelector("body").style.backgroundColor="green"
+        }
+    </script>
+</body>
+</html>

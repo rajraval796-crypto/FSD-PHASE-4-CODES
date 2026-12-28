@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB-570</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+    <!-- <form onsubmit="event.preventDefault(); alert('Form submitted')">
+
+        <div>
+            <label for="username">Username</label>
+            <input id="username" onfocus="this.style.backgroundColor='pink'" onchange="this.style.backgroundColor='yellow'" oninput="this.style.color='red'">
+        </div>
+
+        <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" onchange="this.style.backgroundColor='yellow'" oninput="this.style.color='red'">
+        </div>
+
+        <button type="submit">Submit</button> -->
+            <form class="container mt-5" onsubmit="event.preventDefault(); alert('Form submitted')">
+        <div class="mb-3">
+            <label for="username" class="form-label">Username</label>
+            <input id="username"  class="form-control" onfocus="this.style.backgroundColor='pink'" onchange="this.style.backgroundColor='yellow'" oninput="this.style.color='red'">
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input id="email" type="email" class="form-control" onchange="this.style.backgroundColor='yellow'" oninput="this.style.color='red'">
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</body>
+
+
+</html>

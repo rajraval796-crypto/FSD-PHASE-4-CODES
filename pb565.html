@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB-565</title>
+</head>
+<body>
+    <button onmousedown="checkbutton(event)"> click here</button>
+    <script>
+        function checkbutton(e){
+            if(e.button==0)
+                alert("left clicked")
+            if(e.button==2)
+                alert("right clicked")        
+            }
+    </script>
+</body>
+</html>
