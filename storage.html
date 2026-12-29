@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STORAGE</title>
+</head>
+<body>
+    <input type="text" id="uname">
+    <button onclick="saveuser()">SAVE</button>
+    <button onclick="showuser()">SHOW</button>
+    <button onclick="clearuser()">CLEAR</button>
+    <p id="p1"></p>
+    <script>
+        function saveuser()
+        {
+            let u =document.getElementById("uname").value
+            localStorage.setItem("username",u)
+            sessionStorage.setItem("username",u)
+        }
+
+        function showuser()
+        {
+            let u1=localStorage.getItem("username")
+            let u2=sessionStorage.getItem("username")
+            document.getElementById("p1").innerHTML=`local:${u1} and session:${u2}`;
+        }
+
+        function clearuser()
+        {
+           localStorage.clear()
+           sessionStorage.clear()
+           document.getElementById("p1").innerHTML="cleared!"
+        }
+    </script>
+</body>
+</html>

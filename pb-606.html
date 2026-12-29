@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB-606</title>
+</head>
+<body>
+    <input id="product" placeholder="Product">
+    <input id="price" type="number" placeholder="Price">
+    <input id="discount" type="number" placeholder="Discount">
+    <button onclick="saveData()">Save</button>
+
+    <script>
+        function saveData() {
+            let product = document.getElementById("product").value;
+            let price = document.getElementById("price").value;
+            let discount = document.getElementById("discount").value;
+
+            localStorage.setItem("product", product);
+            localStorage.setItem("price", price);
+            localStorage.setItem("discount", discount);
+
+            console.log("Product:", localStorage.getItem("product"));
+
+            localStorage.removeItem("discount");
+            console.log("Updated data:", {
+                product: localStorage.getItem("product"),
+                price: localStorage.getItem("price"),
+                discount: localStorage.getItem("discount")
+            });
+        }
+    </script>
+</body>
+</html>

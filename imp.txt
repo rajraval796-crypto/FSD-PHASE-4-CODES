@@ -89,3 +89,23 @@ style
 *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* *JS VALIDATION -*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
 
 
+
+
+*-*-*-* don't do the following ques in pb for chapter 8 *-*-*-*
+495 to 503 , 505 , 509
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* *LOCAL STORAGE -*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+
+**--LOCAL STORAGE--**
+1. localStorage.setItem(key,value)
+2. localStorage.getItem(key)
+3. localStorage.removeItem(key)
+4. localStorage.storage.clear()
+
+**--SESSION STORAGE--**
+1. sessionStorage.setItem(key,value)
+2. sessionStorage.getItem(key)
+3. sessionStorage.removeItem(key)
+4. sessionStorage.storage.clear()
+
+
