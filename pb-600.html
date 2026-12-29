@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB-600</title>
+</head>
+<body>
+    <input type="text" id="i1">
+    <input type="submit" onclick="fun()">
+    <script>
+        function fun(){
+            pat=/^\d{4}$/i;
+            u=document.getElementById("i1").value
+            if (pat.test(u))
+            { alert("match found");}
+            else
+            {alert("match not found ")}
+        }   
+    </script>
+</body>
+</html>

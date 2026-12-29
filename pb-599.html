@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB-599</title>
+</head>
+<body>
+    <input type="text" id="i1">
+    <!-- <input type="submit" onclick="fun()"> -->
+    <input type="password" id="i2">
+    <input type="submit" onclick="fun()">
+    <script>
+        function fun(){
+        var p1=/^[_@0-9]/
+        var p2=/^\w{6,12}$/
+        uname=document.getElementById("i1").value
+        pass=document.getElementById("i2").value
+
+        if (uname.length==0||pass.length==0)
+        {alert("username and password cannot be blank");}
+
+        else if(p1.test(uname))
+        {alert(" username should not start with _,@ or numbers")}
+        
+        else if (!p2.test(pass))
+        {alert ("password must be between 6 to 12 characters")}
+        
+        }
+    </script>  
+</body>
+</html>

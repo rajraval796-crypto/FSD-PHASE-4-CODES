@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB-602</title>
+</head>
+<body>
+    Username:<input type="text" id="i1"><br><br>
+    Password:<input type="password" id="i2">
+    <input type="submit" onclick="fun()">
+    <script>
+        function fun(){
+        var p1=/^[A-Za-z_]{6,}$/
+        var p2=/\d+[*#_]+/
+        uname=document.getElementById("i1").value
+        pass=document.getElementById("i2").value
+
+        if (!p1.test(uname))
+        {alert("please enter correct username")}
+
+        if(pass.length<8||pass.length>12)
+        {alert("password must be between 8 to 12 characters")}
+        
+        else if (!p2.test(pass))
+        {alert ("enter valid password")}
+        
+        }
+    </script>
+</body>
+</html>
