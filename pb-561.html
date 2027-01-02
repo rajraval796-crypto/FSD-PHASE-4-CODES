@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB-561</title>
+    <style>
+        .light-mode {
+            background-color: white;
+            color: black;
+        }
+
+        .dark-mode {
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <button id="theme-toggle">Enable Dark Mode</button>
+
+    <div id="page" class="light-mode">
+        <h1>hiiiiiiiiiiiiiiiiiii</h1>
+    </div>
+
+    <script>
+        var themeButton = document.getElementById("theme-toggle");
+        var page = document.getElementById("page");
+        var darkMode = false;
+
+        function changeTheme() {
+            if (darkMode) {
+                page.style.backgroundColor = "white";
+                page.style.color = "black";
+                themeButton.innerText = "Enable Dark Mode";
+                darkMode = false;
+            } else {
+                page.style.backgroundColor = "#333";
+                page.style.color = "white";
+                themeButton.innerText = "Enable Light Mode";
+                darkMode = true;
+            }
+        }
+
+        themeButton.addEventListener("click", changeTheme);
+    </script>
+</body>
+</html>

@@ -108,4 +108,27 @@ style
 3. sessionStorage.removeItem(key)
 4. sessionStorage.storage.clear()
 
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* PROMISE *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
 
+let promise =new Promise((resolve,reject)=>{})
+.then()
+.catch()
+.finally()
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-* ASYNCHRONOUS JS *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+
+async function fun(name)
+
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* IPE *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+tailwind-10
+Bootstrap-20
+javascript-20
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* IMP TOPICS *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+unit-8: do all pb mcqs , very likely for only mcq , for programm : popup boxes (9 marks)
+unit-9: events and method (18 marks)
+unit-10: regular expression , localStorage and sessionStorage (14 marks)
+pb weightage:20-25 out of 41 , and 9 marks of pb mcq form t1,t2,t3
